@@ -1,0 +1,11 @@
+experiment,method,comparator,primary_metric,difference,ci_lower,ci_upper,holm_adjusted_p,positive_signal
+Exp2A,cope_typed,all_failure_episode,joint_credit_accuracy,0.06666666666666667,0.0125,0.12166666666666667,1.2604673793117347e-11,True
+Exp2A,cope_typed,flat_trace,joint_credit_accuracy,-0.0375,-0.0675,-0.010833333333333334,2.8421709430404007e-13,False
+Exp2A,cope_typed,generic_persistent,joint_credit_accuracy,0.010833333333333334,-0.03333333333333333,0.07833333333333334,0.4738037555605853,False
+Exp2A,cope_typed,skill_contract,joint_credit_accuracy,0.006666666666666667,-0.0275,0.04416666666666667,0.4738037555605853,False
+Exp2A,cope_typed,terminal_skill,joint_credit_accuracy,0.07166666666666667,0.041666666666666664,0.1025,5.208611666028377e-12,True
+Exp2B,cope_typed,all_failure_episode,exact_module_decision_accuracy,0.115,0.06916666666666667,0.1625,1.6151857743632938e-08,True
+Exp2B,cope_typed,flat_trace,exact_module_decision_accuracy,0.1025,0.07416666666666667,0.1325,5.558910119830658e-13,True
+Exp2B,cope_typed,generic_persistent,exact_module_decision_accuracy,0.010833333333333334,-0.03833333333333333,0.059166666666666666,0.4338124052967699,False
+Exp2B,cope_typed,skill_contract,exact_module_decision_accuracy,0.03,-0.0025,0.06333333333333334,0.07933723668550922,False
+Exp2B,cope_typed,terminal_skill,exact_module_decision_accuracy,0.04666666666666667,-0.02666666666666667,0.11,0.01804924360022721,False

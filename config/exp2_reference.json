@@ -1,0 +1,46 @@
+{
+  "schema_version": "cope-exp2-reference-v1",
+  "mode": "synthetic_reference",
+  "seed": 20260917,
+  "tasks": [1, 4, 6, 7],
+  "stream_seeds": [1, 2, 3],
+  "rounds": 6,
+  "events_per_round": 120,
+  "cause_counts": {
+    "editor": 16,
+    "planner": 16,
+    "policy": 32,
+    "verifier": 12,
+    "multi_module": 8,
+    "no_update": 24,
+    "abstain": 12
+  },
+  "router_corpus": {
+    "train": 1500,
+    "validation": 300,
+    "blind_test": 300
+  },
+  "state_ranges": {
+    "train": [20, 34],
+    "validation": [35, 39],
+    "blind_test": [40, 44],
+    "evaluation": [45, 49]
+  },
+  "evaluation_checkpoints": [0, 1, 2, 4, 6],
+  "heldout_episodes_per_checkpoint": 4,
+  "module_quota_per_round": 32,
+  "learning_rate": 0.004,
+  "harm_rate": 0.008,
+  "clean_replay_rate": 0.0001,
+  "bootstrap_samples": 2000,
+  "claim_gate": {
+    "auc_gain_points": 5.0,
+    "final_gain_points": 8.0,
+    "fur_max": 0.10,
+    "fur_relative_reduction": 0.70,
+    "retention_margin_points": -3.0,
+    "stratum_gain_points": 8.0,
+    "generic_noninferiority_margin_points": -3.0
+  }
+}
+

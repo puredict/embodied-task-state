@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" role="img" aria-label="State scaling correctness and aggregate completion tokens">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101d36"/><stop offset="1" stop-color="#080d19"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="8"/></filter><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9" fill="#7386a7"/></marker></defs>
+<rect width="1200" height="660" fill="url(#bg)"/>
+<style>text{font-family:Inter,Arial,sans-serif} .small{font-size:18px;fill:#a8b8d5}.label{font-size:20px;fill:#f3f7ff;font-weight:650}.title{font-size:34px;fill:#f3f7ff;font-weight:700}.sub{font-size:20px;fill:#a8b8d5}</style>
+<text x="60" y="63" class="title" text-anchor="start">State scaling: 36 cases at each size</text>
+<text x="60" y="99" class="sub" text-anchor="start">Correct final states and total output tokens from the released aggregate table.</text>
+<rect x="60" y="139" width="530" height="419" rx="20" fill="#111c32" stroke="#273653" stroke-width="2"/>
+<rect x="610" y="139" width="530" height="419" rx="20" fill="#111c32" stroke="#273653" stroke-width="2"/>
+<text x="84" y="180" class="label" text-anchor="start">Correct final states</text>
+<text x="634" y="180" class="label" text-anchor="start">Aggregate output tokens</text>
+<line x1="105" y1="488.0" x2="550" y2="488.0" stroke="#273653" stroke-width="1"/>
+<text x="93" y="494.0" class="small" text-anchor="end">0</text>
+<line x1="105" y1="421.75" x2="550" y2="421.75" stroke="#273653" stroke-width="1"/>
+<text x="93" y="427.75" class="small" text-anchor="end">9</text>
+<line x1="105" y1="355.5" x2="550" y2="355.5" stroke="#273653" stroke-width="1"/>
+<text x="93" y="361.5" class="small" text-anchor="end">18</text>
+<line x1="105" y1="289.25" x2="550" y2="289.25" stroke="#273653" stroke-width="1"/>
+<text x="93" y="295.25" class="small" text-anchor="end">27</text>
+<line x1="105" y1="223.0" x2="550" y2="223.0" stroke="#273653" stroke-width="1"/>
+<text x="93" y="229.0" class="small" text-anchor="end">36</text>
+<text x="145" y="523" class="small" text-anchor="middle">4</text>
+<text x="320" y="523" class="small" text-anchor="middle">16</text>
+<text x="495" y="523" class="small" text-anchor="middle">32</text>
+<polyline points="145.0,230.4 320.0,223.0 495.0,223.0" fill="none" stroke="#4de0e8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="145.0" cy="230.4" r="6" fill="#4de0e8" stroke="#0a1020" stroke-width="2"/>
+<circle cx="320.0" cy="223.0" r="6" fill="#4de0e8" stroke="#0a1020" stroke-width="2"/>
+<circle cx="495.0" cy="223.0" r="6" fill="#4de0e8" stroke="#0a1020" stroke-width="2"/>
+<polyline points="145.0,237.7 320.0,237.7 495.0,237.7" fill="none" stroke="#67e3b0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="145.0" cy="237.7" r="6" fill="#67e3b0" stroke="#0a1020" stroke-width="2"/>
+<circle cx="320.0" cy="237.7" r="6" fill="#67e3b0" stroke="#0a1020" stroke-width="2"/>
+<circle cx="495.0" cy="237.7" r="6" fill="#67e3b0" stroke="#0a1020" stroke-width="2"/>
+<polyline points="145.0,252.4 320.0,245.1 495.0,245.1" fill="none" stroke="#aa8bff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="145.0" cy="252.4" r="6" fill="#aa8bff" stroke="#0a1020" stroke-width="2"/>
+<circle cx="320.0" cy="245.1" r="6" fill="#aa8bff" stroke="#0a1020" stroke-width="2"/>
+<circle cx="495.0" cy="245.1" r="6" fill="#aa8bff" stroke="#0a1020" stroke-width="2"/>
+<polyline points="145.0,267.2 320.0,392.3 495.0,429.1" fill="none" stroke="#ffca75" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="145.0" cy="267.2" r="6" fill="#ffca75" stroke="#0a1020" stroke-width="2"/>
+<circle cx="320.0" cy="392.3" r="6" fill="#ffca75" stroke="#0a1020" stroke-width="2"/>
+<circle cx="495.0" cy="429.1" r="6" fill="#ffca75" stroke="#0a1020" stroke-width="2"/>
+<line x1="655" y1="488.0" x2="1100" y2="488.0" stroke="#273653" stroke-width="1"/>
+<text x="643" y="494.0" class="small" text-anchor="end">0k</text>
+<line x1="655" y1="421.75" x2="1100" y2="421.75" stroke="#273653" stroke-width="1"/>
+<text x="643" y="427.75" class="small" text-anchor="end">50k</text>
+<line x1="655" y1="355.5" x2="1100" y2="355.5" stroke="#273653" stroke-width="1"/>
+<text x="643" y="361.5" class="small" text-anchor="end">100k</text>
+<line x1="655" y1="289.25" x2="1100" y2="289.25" stroke="#273653" stroke-width="1"/>
+<text x="643" y="295.25" class="small" text-anchor="end">150k</text>
+<line x1="655" y1="223.0" x2="1100" y2="223.0" stroke="#273653" stroke-width="1"/>
+<text x="643" y="229.0" class="small" text-anchor="end">200k</text>
+<text x="695" y="523" class="small" text-anchor="middle">4</text>
+<text x="870" y="523" class="small" text-anchor="middle">16</text>
+<text x="1045" y="523" class="small" text-anchor="middle">32</text>
+<polyline points="695.0,478.9 870.0,478.9 1045.0,478.9" fill="none" stroke="#4de0e8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="695.0" cy="478.9" r="6" fill="#4de0e8" stroke="#0a1020" stroke-width="2"/>
+<circle cx="870.0" cy="478.9" r="6" fill="#4de0e8" stroke="#0a1020" stroke-width="2"/>
+<circle cx="1045.0" cy="478.9" r="6" fill="#4de0e8" stroke="#0a1020" stroke-width="2"/>
+<polyline points="695.0,478.8 870.0,478.8 1045.0,478.8" fill="none" stroke="#67e3b0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="695.0" cy="478.8" r="6" fill="#67e3b0" stroke="#0a1020" stroke-width="2"/>
+<circle cx="870.0" cy="478.8" r="6" fill="#67e3b0" stroke="#0a1020" stroke-width="2"/>
+<circle cx="1045.0" cy="478.8" r="6" fill="#67e3b0" stroke="#0a1020" stroke-width="2"/>
+<polyline points="695.0,478.6 870.0,478.7 1045.0,478.5" fill="none" stroke="#aa8bff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="695.0" cy="478.6" r="6" fill="#aa8bff" stroke="#0a1020" stroke-width="2"/>
+<circle cx="870.0" cy="478.7" r="6" fill="#aa8bff" stroke="#0a1020" stroke-width="2"/>
+<circle cx="1045.0" cy="478.5" r="6" fill="#aa8bff" stroke="#0a1020" stroke-width="2"/>
+<polyline points="695.0,453.0 870.0,339.6 1045.0,233.9" fill="none" stroke="#ffca75" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="695.0" cy="453.0" r="6" fill="#ffca75" stroke="#0a1020" stroke-width="2"/>
+<circle cx="870.0" cy="339.6" r="6" fill="#ffca75" stroke="#0a1020" stroke-width="2"/>
+<circle cx="1045.0" cy="233.9" r="6" fill="#ffca75" stroke="#0a1020" stroke-width="2"/>
+<line x1="80" y1="605" x2="107" y2="605" stroke="#4de0e8" stroke-width="5"/>
+<text x="117" y="612" class="small" text-anchor="start">CoPE</text>
+<line x1="345" y1="605" x2="372" y2="605" stroke="#67e3b0" stroke-width="5"/>
+<text x="382" y="612" class="small" text-anchor="start">Neutral typed</text>
+<line x1="610" y1="605" x2="637" y2="605" stroke="#aa8bff" stroke-width="5"/>
+<text x="647" y="612" class="small" text-anchor="start">Compact edit</text>
+<line x1="875" y1="605" x2="902" y2="605" stroke="#ffca75" stroke-width="5"/>
+<text x="912" y="612" class="small" text-anchor="start">Full regeneration</text>
+<text x="600" y="645" class="small" text-anchor="middle">At 32: CoPE 6,891 vs full regeneration 191,787 tokens (96.4% less).</text>
+</svg>

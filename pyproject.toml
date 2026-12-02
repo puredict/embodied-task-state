@@ -11,6 +11,7 @@ dependencies = []
 
 [project.optional-dependencies]
 test = ["pytest>=7"]
+visuals = ["Pillow>=10", "imageio-ffmpeg>=0.6"]
 
 [project.scripts]
 cope-exp2 = "cope_exp2.cli:main"

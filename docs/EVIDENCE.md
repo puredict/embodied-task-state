@@ -20,6 +20,8 @@ Source records: `research/shared_envelope_scaling_2026-08-03/run_openrouter_v1/0
 
 The original prompt corpus, raw model responses, and provider access are absent here. This table and the checker reproduce arithmetic, not model outputs or the paired test. The experiment measures representation fidelity, not robot success.
 
+The state-scaling SVG reads only `results/state_scaling.csv`; plotted values are the released aggregate counts and token totals.
+
 ## Prospective failure routing (formal Exp2A/Exp2B)
 
 Source records: local `exp2_formal/formal_exp2ab_v4/FORMAL_RESULT_SUMMARY.md` and `remote_public_run/evaluator/{EXP2A_RESULTS_V7.json,EXP2B_RESULTS_V7.json,FORMAL_RESULT_RECEIPT.json,POSITIVE_RESULT_RECEIPT.json}`. The release `results/routing_comparisons.csv` contains **all ten comparator rows**, including null and negative results, extracted from the two final V7 audits. It contains no individual public record or sealed label.
@@ -34,9 +36,13 @@ Source records: local `exp2_formal/formal_exp2ab_v4/FORMAL_RESULT_SUMMARY.md` an
 
 Individual records, sealed gold labels, frozen predictor artifacts, and full evaluator chain are not distributed. Thus independent recomputation of paired intervals and exact p values is unavailable in this release. The local `cope_exp2` runner is a deterministic **synthetic reference** with different data and cannot reproduce these formal numbers. Its historical claim gate explicitly forbids treating synthetic outcomes as paper-level evidence.
 
+The failure-routing SVG shows all ten rows from `results/routing_comparisons.csv`, including negative and null comparisons. Its interval bars are the reported intervals, not recalculated intervals.
+
 ## Other embodied evidence
 
 The broader private CoPE archive contains LIBERO/OpenVLA integration pilots and simulator studies. Those scripts and assets have external runtime dependencies and unresolved release/attribution boundaries, so this curated repository does not distribute or claim to reproduce them. This repository's validated runnable surface is the task-state engine and synthetic reference runner.
+
+The released MP4 and GIF are original symbolic animations of `examples/task_state_demo.py`. They show ledger revisions, not footage from a robot or simulator. The architecture and timeline figures are explanatory drawings. Run `python3 scripts/render_visuals.py` after installing the optional `visuals` dependencies to rebuild them.
 
 ## Release checks
 

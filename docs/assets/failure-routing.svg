@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="870" viewBox="0 0 1200 870" role="img" aria-label="All ten formal failure-routing comparisons and paired confidence intervals">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101d36"/><stop offset="1" stop-color="#080d19"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="8"/></filter><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9" fill="#7386a7"/></marker></defs>
+<rect width="1200" height="870" fill="url(#bg)"/>
+<style>text{font-family:Inter,Arial,sans-serif} .small{font-size:18px;fill:#a8b8d5}.label{font-size:20px;fill:#f3f7ff;font-weight:650}.title{font-size:34px;fill:#f3f7ff;font-weight:700}.sub{font-size:20px;fill:#a8b8d5}</style>
+<text x="60" y="65" class="title" text-anchor="start">Failure routing: all 10 comparisons</text>
+<text x="60" y="101" class="sub" text-anchor="start">Difference from each baseline in percentage points; bars show reported 95% intervals.</text>
+<rect x="60" y="144" width="1080" height="645" rx="20" fill="#111c32" stroke="#273653" stroke-width="2"/>
+<line x1="430.9375" y1="201" x2="430.9375" y2="738" stroke="#273653" stroke-width="1"/>
+<text x="430.9375" y="766" class="small" text-anchor="middle">-10</text>
+<line x1="533.28125" y1="201" x2="533.28125" y2="738" stroke="#273653" stroke-width="1"/>
+<text x="533.28125" y="766" class="small" text-anchor="middle">-5</text>
+<line x1="635.625" y1="201" x2="635.625" y2="738" stroke="#57708d" stroke-width="2"/>
+<text x="635.625" y="766" class="small" text-anchor="middle">+0</text>
+<line x1="737.96875" y1="201" x2="737.96875" y2="738" stroke="#273653" stroke-width="1"/>
+<text x="737.96875" y="766" class="small" text-anchor="middle">+5</text>
+<line x1="840.3125" y1="201" x2="840.3125" y2="738" stroke="#273653" stroke-width="1"/>
+<text x="840.3125" y="766" class="small" text-anchor="middle">+10</text>
+<line x1="942.65625" y1="201" x2="942.65625" y2="738" stroke="#273653" stroke-width="1"/>
+<text x="942.65625" y="766" class="small" text-anchor="middle">+15</text>
+<line x1="1045.0" y1="201" x2="1045.0" y2="738" stroke="#273653" stroke-width="1"/>
+<text x="1045.0" y="766" class="small" text-anchor="middle">+20</text>
+<text x="78" y="191" class="small" text-anchor="start">BASELINE</text>
+<text x="390" y="191" class="small" text-anchor="start">CoPE minus baseline</text>
+<text x="78" y="229" class="small" text-anchor="start" style="fill:#4de0e8">A  ·  failed attempt</text>
+<text x="78" y="510" class="small" text-anchor="start" style="fill:#aa8bff">B  ·  module / no update</text>
+<text x="80" y="277" class="small" text-anchor="start" style="fill:#f3f7ff">All-failure episode</text>
+<line x1="661.2109375" y1="270" x2="884.6614583333334" y2="270" stroke="#4de0e8" stroke-width="4"/>
+<line x1="661.2109375" y1="263" x2="661.2109375" y2="277" stroke="#4de0e8" stroke-width="3"/>
+<line x1="884.6614583333334" y1="263" x2="884.6614583333334" y2="277" stroke="#4de0e8" stroke-width="3"/>
+<circle cx="772.1" cy="270" r="7" fill="#4de0e8"/>
+<text x="1061" y="277" class="small" text-anchor="start" style="fill:#4de0e8">+6.67</text>
+<text x="80" y="327" class="small" text-anchor="start" style="fill:#a8b8d5">Flat trace</text>
+<line x1="497.4609375" y1="320" x2="613.4505208333333" y2="320" stroke="#a8b8d5" stroke-width="4"/>
+<line x1="497.4609375" y1="313" x2="497.4609375" y2="327" stroke="#a8b8d5" stroke-width="3"/>
+<line x1="613.4505208333333" y1="313" x2="613.4505208333333" y2="327" stroke="#a8b8d5" stroke-width="3"/>
+<circle cx="558.9" cy="320" r="7" fill="#a8b8d5"/>
+<text x="1061" y="327" class="small" text-anchor="start" style="fill:#a8b8d5">-3.75</text>
+<text x="80" y="377" class="small" text-anchor="start" style="fill:#a8b8d5">Generic persistent</text>
+<line x1="567.3958333333333" y1="370" x2="795.9635416666667" y2="370" stroke="#a8b8d5" stroke-width="4"/>
+<line x1="567.3958333333333" y1="363" x2="567.3958333333333" y2="377" stroke="#a8b8d5" stroke-width="3"/>
+<line x1="795.9635416666667" y1="363" x2="795.9635416666667" y2="377" stroke="#a8b8d5" stroke-width="3"/>
+<circle cx="657.8" cy="370" r="7" fill="#a8b8d5"/>
+<text x="1061" y="377" class="small" text-anchor="start" style="fill:#a8b8d5">+1.08</text>
+<text x="80" y="427" class="small" text-anchor="start" style="fill:#a8b8d5">Skill contract</text>
+<line x1="579.3359375" y1="420" x2="726.0286458333334" y2="420" stroke="#a8b8d5" stroke-width="4"/>
+<line x1="579.3359375" y1="413" x2="579.3359375" y2="427" stroke="#a8b8d5" stroke-width="3"/>
+<line x1="726.0286458333334" y1="413" x2="726.0286458333334" y2="427" stroke="#a8b8d5" stroke-width="3"/>
+<circle cx="649.3" cy="420" r="7" fill="#a8b8d5"/>
+<text x="1061" y="427" class="small" text-anchor="start" style="fill:#a8b8d5">+0.67</text>
+<text x="80" y="477" class="small" text-anchor="start" style="fill:#f3f7ff">Terminal skill</text>
+<line x1="720.9114583333333" y1="470" x2="845.4296875" y2="470" stroke="#4de0e8" stroke-width="4"/>
+<line x1="720.9114583333333" y1="463" x2="720.9114583333333" y2="477" stroke="#4de0e8" stroke-width="3"/>
+<line x1="845.4296875" y1="463" x2="845.4296875" y2="477" stroke="#4de0e8" stroke-width="3"/>
+<circle cx="782.3" cy="470" r="7" fill="#4de0e8"/>
+<text x="1061" y="477" class="small" text-anchor="start" style="fill:#4de0e8">+7.17</text>
+<text x="80" y="550" class="small" text-anchor="start" style="fill:#f3f7ff">All-failure episode</text>
+<line x1="777.2005208333334" y1="543" x2="968.2421875" y2="543" stroke="#aa8bff" stroke-width="4"/>
+<line x1="777.2005208333334" y1="536" x2="777.2005208333334" y2="550" stroke="#aa8bff" stroke-width="3"/>
+<line x1="968.2421875" y1="536" x2="968.2421875" y2="550" stroke="#aa8bff" stroke-width="3"/>
+<circle cx="871.0" cy="543" r="7" fill="#aa8bff"/>
+<text x="1061" y="550" class="small" text-anchor="start" style="fill:#aa8bff">+11.50</text>
+<text x="80" y="600" class="small" text-anchor="start" style="fill:#f3f7ff">Flat trace</text>
+<line x1="787.4348958333334" y1="593" x2="906.8359375" y2="593" stroke="#aa8bff" stroke-width="4"/>
+<line x1="787.4348958333334" y1="586" x2="787.4348958333334" y2="600" stroke="#aa8bff" stroke-width="3"/>
+<line x1="906.8359375" y1="586" x2="906.8359375" y2="600" stroke="#aa8bff" stroke-width="3"/>
+<circle cx="845.4" cy="593" r="7" fill="#aa8bff"/>
+<text x="1061" y="600" class="small" text-anchor="start" style="fill:#aa8bff">+10.25</text>
+<text x="80" y="650" class="small" text-anchor="start" style="fill:#a8b8d5">Generic persistent</text>
+<line x1="557.1614583333334" y1="643" x2="756.7317708333334" y2="643" stroke="#a8b8d5" stroke-width="4"/>
+<line x1="557.1614583333334" y1="636" x2="557.1614583333334" y2="650" stroke="#a8b8d5" stroke-width="3"/>
+<line x1="756.7317708333334" y1="636" x2="756.7317708333334" y2="650" stroke="#a8b8d5" stroke-width="3"/>
+<circle cx="657.8" cy="643" r="7" fill="#a8b8d5"/>
+<text x="1061" y="650" class="small" text-anchor="start" style="fill:#a8b8d5">+1.08</text>
+<text x="80" y="700" class="small" text-anchor="start" style="fill:#a8b8d5">Skill contract</text>
+<line x1="630.5078125" y1="693" x2="765.2604166666667" y2="693" stroke="#a8b8d5" stroke-width="4"/>
+<line x1="630.5078125" y1="686" x2="630.5078125" y2="700" stroke="#a8b8d5" stroke-width="3"/>
+<line x1="765.2604166666667" y1="686" x2="765.2604166666667" y2="700" stroke="#a8b8d5" stroke-width="3"/>
+<circle cx="697.0" cy="693" r="7" fill="#a8b8d5"/>
+<text x="1061" y="700" class="small" text-anchor="start" style="fill:#a8b8d5">+3.00</text>
+<text x="80" y="750" class="small" text-anchor="start" style="fill:#a8b8d5">Terminal skill</text>
+<line x1="581.0416666666666" y1="743" x2="860.78125" y2="743" stroke="#a8b8d5" stroke-width="4"/>
+<line x1="581.0416666666666" y1="736" x2="581.0416666666666" y2="750" stroke="#a8b8d5" stroke-width="3"/>
+<line x1="860.78125" y1="736" x2="860.78125" y2="750" stroke="#a8b8d5" stroke-width="3"/>
+<circle cx="731.1" cy="743" r="7" fill="#a8b8d5"/>
+<text x="1061" y="750" class="small" text-anchor="start" style="fill:#a8b8d5">+4.67</text>
+<text x="600" y="835" class="small" text-anchor="middle">Colored rows are the four positive comparisons; gray rows include null and negative results.</text>
+</svg>
